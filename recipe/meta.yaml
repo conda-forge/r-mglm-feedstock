@@ -1,4 +1,4 @@
-{% set version = "0.2.1" %}
+{% set version = "0.2.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/MGLM_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/MGLM/MGLM_{{ version }}.tar.gz
-  sha256: aed900e67f6aa30f1f5da2220a7621fdaad2428697bf4be4a68f9192b29d6d3a
+  sha256: 8e79629e2b7756e49420fd5e0d0f3f6f6aa39a51b14861a0e0b5fc4dcec0383e
 
 build:
-  number: 4
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
