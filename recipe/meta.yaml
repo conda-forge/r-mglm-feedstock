@@ -3,7 +3,7 @@
 
 package:
   name: r-mglm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8e79629e2b7756e49420fd5e0d0f3f6f6aa39a51b14861a0e0b5fc4dcec0383e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
